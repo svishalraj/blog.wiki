@@ -1,4 +1,4 @@
-**1. Table rendering issue**
+# 1. Table rendering issue
 
 I had an issue of rendering a table using the following snippet:
 
