@@ -5,5 +5,5 @@ This is mainly caused because of two issues
 2. Architecture
 
 Ensure that all the deployments targets are in sync with dependent libraries such as 10.2 must be in all the dependent projects.
-The architecture should be: 
-armv7 armv7s x86_64 arm64
+
+The architecture should be: **armv7 armv7s x86_64 arm64**
