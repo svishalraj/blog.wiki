@@ -2,7 +2,7 @@
 
 I had an issue of rendering a table using the following snippet:
 
-`public render() {
+public render() {
         return(
             <div className="row">
                 <h2> Task List </h2>
@@ -25,4 +25,4 @@ I had an issue of rendering a table using the following snippet:
                 </table>
             </div>
         );
-    }`
+    }
